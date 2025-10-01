@@ -1,0 +1,66 @@
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to bottom right, #867e99, #bdadad);
+}
+
+.hero .profile-pic {
+    width: 250px;       /* Bigger size since it's a full photo */
+    height: auto;       /* Keeps natural proportions */
+    border-radius: 20px; /* Rounded corners instead of full circle */
+    margin-bottom: 20px;
+    border: 4px solid #444;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.contact-options {
+  max-width: 500px;       /* optional: limit width */
+  margin: 0 auto;         /* center the whole block */
+  text-align: center;      /* center the heading */
+  background-color: #444;  /* green background */
+  padding: 30px;          /* add spacing inside */
+  border-radius: 12px;    /* optional: rounded corners */
+  color: white; 
+}
+
+.contact-options h2 {
+  margin-bottom: 20px;
+  font-size: 2.0rem;
+  color: white;
+}
+
+.contact-options ul {
+  list-style: none;        /* remove bullets */
+  padding: 0;
+  margin: 0;
+}
+
+.contact-options li {
+  display: flex;           /* flex for icon + text */
+  align-items: center;     /* vertically align icon + text */
+  justify-content: center; /* center the whole row */
+  gap: 10px;               /* space between icon and text */
+  margin: 10px 0;          /* space between items */
+  font-size: 16px;
+}
+
+.contact-options li i {
+  font-size: 20px;
+  color: black;             /* icon color */
+  min-width: 20px;         /* ensures alignment if icon size varies */
+  text-align: center;
+}
+
+.contact-options li a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+.contact-options li a:hover {
+  color: gray;
+}
+
+p,blockquote{
+    font-size: 1.5rem;
+}
